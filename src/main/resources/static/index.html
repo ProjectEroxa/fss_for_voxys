@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Storage Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>📁 File Storage Service</h1>
+
+    <!-- Секция загрузки -->
+    <div class="upload-section">
+        <h2>Загрузка файлов</h2>
+        <div class="upload-controls">
+            <input type="file" id="fileInput" multiple>
+            <button onclick="uploadFiles()" class="btn-primary">Загрузить</button>
+        </div>
+        <div id="uploadStatus" class="status"></div>
+    </div>
+
+    <!-- Секция управления -->
+    <div class="management-section">
+        <h2>Управление файлами</h2>
+        <div class="management-controls">
+            <button onclick="refreshList()" class="btn-secondary">🔄 Обновить список</button>
+            <button onclick="deleteSelected()" class="btn-danger" id="deleteSelectedBtn">🗑️ Удалить выбранные</button>
+        </div>
+    </div>
+
+    <!-- Секция поиска -->
+    <div class="search-section">
+        <input type="text" id="searchInput" placeholder="🔍 Поиск файлов..." class="search-input">
+    </div>
+
+    <!-- Секция списка файлов -->
+    <div class="files-section">
+        <h2>Список файлов</h2>
+        <div class="file-header">
+            <input type="checkbox" onclick="selectAll()" id="selectAllCheckbox">
+            <span>Выбрать все</span>
+        </div>
+        <div id="filesList" class="files-list">
+            <div class="loading">Загрузка...</div>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

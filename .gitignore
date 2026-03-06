@@ -1,0 +1,63 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+.vscode/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+*.gz
+
+# Uploads
+uploads/
+!uploads/.gitkeep
+
+# Docker
+.dockerignore
+*.pid
+*.seed
+*.pid.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+*.env
+application-local.yml
+application-dev.yml
+application-prod.yml
+
+# Temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
